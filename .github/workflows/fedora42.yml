@@ -12,8 +12,6 @@ on:
     paths:
       - 'fedora42/**'
       - '.github/workflows/fedora42.yml'
-  schedule:
-    - cron: '10 10 * * 4'
   workflow_dispatch:
 
 permissions: write-all

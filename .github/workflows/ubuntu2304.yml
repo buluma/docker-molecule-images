@@ -12,8 +12,6 @@ on:
     paths:
       - 'ubuntu2304/**'
       - '.github/workflows/ubuntu2304.yml'
-  schedule:
-    - cron: '10 08 * * 3'
   workflow_dispatch:
 
 permissions: write-all

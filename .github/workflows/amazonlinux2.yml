@@ -12,8 +12,6 @@ on:
     paths:
       - 'amazonlinux2/**'
       - '.github/workflows/amazonlinux2.yml'
-  schedule:
-    - cron: '10 02 * * 1'
   workflow_dispatch:
 
 permissions: write-all

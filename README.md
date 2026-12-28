@@ -8,6 +8,8 @@ This project provides ready-to-use Docker images for numerous Linux distribution
 
 ## Available Distributions
 
+Deprecated images no longer receive scheduled rebuilds. Their workflows remain available for manual runs.
+
 ### Alpine Linux
 
 - [alpine-openrc](alpine-openrc/) - Alpine Linux with OpenRC init system (Rolling release)
@@ -40,7 +42,7 @@ This project provides ready-to-use Docker images for numerous Linux distribution
 
 - [fedora45](fedora45/) - Fedora 45 with systemd (EOL: December 8, 2027)
 - [fedora44](fedora44/) - Fedora 44 with systemd (EOL: June 2, 2027)
-- [fedora43](fedora43/) - Fedora 43 with systemd (EOL: December 1, 2026)
+- [fedora43](fedora43/) - Fedora 43 with systemd ⚠️ *(Deprecated - EOL December 2, 2026)*
 - [fedora42](fedora42/) - Fedora 42 with systemd ⚠️ *(Deprecated - EOL May 27, 2026)*
 - [fedora41](fedora41/) - Fedora 41 with systemd ⚠️ *(Deprecated - EOL December 15, 2025)*
 - [fedora40](fedora40/) - Fedora 40 with systemd ⚠️ *(Deprecated - EOL May 13, 2025)*
@@ -54,10 +56,12 @@ This project provides ready-to-use Docker images for numerous Linux distribution
 
 ### openEuler
 
+- [openeuler2609](openeuler2609/) - openEuler 26.09 with systemd
 - [openeuler](openeuler/) - openEuler 24.03 LTS with systemd (LTS)
 
 ### OpenSUSE
 
+- [opensuse161](opensuse161/) - openSUSE Leap 16.1 with systemd (EOL November 30, 2028)
 - [opensuse156](opensuse156/) - openSUSE Leap 15.6 with systemd ⚠️ *(Deprecated - EOL April 30, 2026)*
 - [opensuse-tumbleweed](opensuse-tumbleweed/) - openSUSE Tumbleweed with systemd (Rolling release)
 - [opensuse](opensuse/) - openSUSE Leap 16.0 with systemd (EOL: October 31, 2027)
@@ -91,6 +95,7 @@ This project provides ready-to-use Docker images for numerous Linux distribution
 
 - [opensuse-tumbleweed](opensuse-tumbleweed/) - openSUSE Tumbleweed with systemd (Rolling release)
 - [opensuse156](opensuse156/) - openSUSE Leap 15.6 with systemd ⚠️ *(Deprecated - EOL April 30, 2026)*
+- [sles161](sles161/) - SUSE Linux Enterprise Server 16.1 with systemd (SUSE BCI)
 - [sles15](sles15/) - SUSE Linux Enterprise Server 15 with systemd ⚠️ *(Deprecated - Auth required, systemd path issue)*
 - [sles12](sles12/) - SUSE Linux Enterprise Server 12 with systemd ⚠️ *(Deprecated - Auth required)*
 
@@ -182,10 +187,12 @@ docker run -it --rm --privileged -v /sys/fs/cgroup:/sys/fs/cgroup:rw ghcr.io/bul
 
 ### Openeuler
 
+[![openeuler2609](https://github.com/buluma/docker-molecule-images/actions/workflows/openeuler2609.yml/badge.svg)](https://github.com/buluma/docker-molecule-images/actions/workflows/openeuler2609.yml)
 [![openeuler](https://github.com/buluma/docker-molecule-images/actions/workflows/openeuler.yml/badge.svg)](https://github.com/buluma/docker-molecule-images/actions/workflows/openeuler.yml)
 
 ### Opensuse
 
+[![opensuse161](https://github.com/buluma/docker-molecule-images/actions/workflows/opensuse161.yml/badge.svg)](https://github.com/buluma/docker-molecule-images/actions/workflows/opensuse161.yml)
 [![opensuse](https://github.com/buluma/docker-molecule-images/actions/workflows/opensuse.yml/badge.svg)](https://github.com/buluma/docker-molecule-images/actions/workflows/opensuse.yml)
 [![opensuse156](https://github.com/buluma/docker-molecule-images/actions/workflows/opensuse156.yml/badge.svg)](https://github.com/buluma/docker-molecule-images/actions/workflows/opensuse156.yml)
 
@@ -215,6 +222,7 @@ docker run -it --rm --privileged -v /sys/fs/cgroup:/sys/fs/cgroup:rw ghcr.io/bul
 
 ### SUSE
 
+[![sles161](https://github.com/buluma/docker-molecule-images/actions/workflows/sles161.yml/badge.svg)](https://github.com/buluma/docker-molecule-images/actions/workflows/sles161.yml)
 [![opensuse-tumbleweed](https://github.com/buluma/docker-molecule-images/actions/workflows/opensuse-tumbleweed.yml/badge.svg)](https://github.com/buluma/docker-molecule-images/actions/workflows/opensuse-tumbleweed.yml)
 
 ### Ubuntu

@@ -12,8 +12,6 @@ on:
     paths:
       - 'debian11/**'
       - '.github/workflows/debian11.yml'
-  schedule:
-    - cron: '10 06 * * 2'
   workflow_dispatch:
 
 permissions: write-all

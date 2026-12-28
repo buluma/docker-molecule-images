@@ -12,8 +12,6 @@ on:
     paths:
       - 'opensuse156/**'
       - '.github/workflows/opensuse156.yml'
-  schedule:
-    - cron: '10 10 * * 5'
   workflow_dispatch:
 
 permissions: write-all

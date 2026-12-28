@@ -12,8 +12,6 @@ on:
     paths:
       - 'sles12/**'
       - '.github/workflows/sles12.yml'
-  schedule:
-    - cron: '10 12 * * 5'
   workflow_dispatch:
 
 permissions: write-all
